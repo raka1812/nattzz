@@ -1,0 +1,19 @@
+{
+  "profile": {
+    "src": "assets/nattzz-profile.jpg",
+    "alt": "Nattzz Minecraft Avatar"
+  },
+  "gallery": [
+    { "title": "Minecraft Survival", "src": "assets/survival.jpg", "category": "Gameplay" },
+    { "title": "Minecraft Builds", "src": "assets/builds.jpg", "category": "Builds" },
+    { "title": "Minecraft Addons", "src": "assets/addons.jpg", "category": "Addons" },
+    { "title": "Minecraft Landscape", "src": "assets/landscape.jpg", "category": "Landscape" },
+    { "title": "Minecraft Caves", "src": "assets/caves.jpg", "category": "Caves" },
+    { "title": "Minecraft Shaders", "src": "assets/shaders.jpg", "category": "Shaders" }
+  ],
+  "addons": [
+    { "name": "Addon Name", "description": "Short description of the addon.", "category": "Category", "src": "assets/addon-1.jpg", "link": "" },
+    { "name": "Addon Name", "description": "Short description of the addon.", "category": "Category", "src": "assets/addon-2.jpg", "link": "" },
+    { "name": "Addon Name", "description": "Short description of the addon.", "category": "Category", "src": "assets/addon-3.jpg", "link": "" }
+  ]
+}
